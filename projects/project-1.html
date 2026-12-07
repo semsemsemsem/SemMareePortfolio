@@ -7,7 +7,7 @@
 <title>A turn based combat tool — Sem Maree</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400..600;1,400..500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
   <div class="wrap">
     <a href="../index.html" class="brand"><span class="mark"></span>Sem Maree</a>
     <div style="display:flex;align-items:center;gap:8px">
-      <a href="../index.html#work" class="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>All work</a>
+      <a href="../index.html#work" class="back">← All work</a>
     </div>
   </div>
 </nav>
@@ -42,10 +42,10 @@
 
   <!-- [EDIT] quick facts -->
   <div class="p-meta">
-    <div><h4><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>My role</h4><p>Tool designer</p></div>
-    <div><h4><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Team</h4><p>1 person</p></div>
-    <div><h4><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Duration</h4><p>8 weeks</p></div>
-    <div><h4><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>Tools</h4><p>Unreal Engine 5</p></div>
+    <div><h4>My role</h4><p>Tool designer</p></div>
+    <div><h4>Team</h4><p>1 person</p></div>
+    <div><h4>Duration</h4><p>8 weeks</p></div>
+    <div><h4>Tools</h4><p>Unreal Engine 5</p></div>
   </div>
 
   <div class="p-body">
@@ -75,7 +75,7 @@
 
       <!-- 01 RESEARCH -->
       <div class="p-step">
-        <div class="p-step-head"><span class="step-num">01</span><h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>Research</h3></div>
+        <div class="p-step-head"><span class="step-num">01</span><h3>Research</h3></div>
         <ul class="p-points">
           <li><strong>Player experience:</strong> a pattern analysis gave me <em>"Time to strategize"</em>: combat pauses on the player's turn so they can weigh all their options.</li>
           <li><strong>Hidden mechanics:</strong> stats like DVs and StatEXP serve casual and competitive players at the same time. You don't need them to win, but they give an edge if you know them.</li>
@@ -105,7 +105,7 @@
 
       <!-- 02 PLAN -->
       <div class="p-step">
-        <div class="p-step-head"><span class="step-num">02</span><h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg>Plan</h3></div>
+        <div class="p-step-head"><span class="step-num">02</span><h3>Plan</h3></div>
         <ul class="p-points">
           <li><strong>Conditions of Satisfaction:</strong> based on the research, with a clear goal for each week.</li>
           <li><strong>One system at a time:</strong> with many systems depending on each other, the CoS made it possible to finish one part before starting the next, instead of working on everything at once.</li>
@@ -118,7 +118,7 @@
 
       <!-- 03 BUILD -->
       <div class="p-step">
-        <div class="p-step-head"><span class="step-num">03</span><h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>Build</h3></div>
+        <div class="p-step-head"><span class="step-num">03</span><h3>Build</h3></div>
         <ul class="p-points">
           <li><strong>Battle manager:</strong> holds most of the logic; other blueprints only send it input. The move-select UI only tells it which move was picked, and the manager handles the rest.</li>
           <li><strong>Data:</strong> every creature lives in one data table.</li>
@@ -136,7 +136,7 @@
 
       <!-- 04 PLAYTEST -->
       <div class="p-step">
-        <div class="p-step-head"><span class="step-num">04</span><h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4"/><path d="M8 10v4"/><path d="M15 13h.01"/><path d="M18 11h.01"/></svg>Playtest</h3></div>
+        <div class="p-step-head"><span class="step-num">04</span><h3>Playtest</h3></div>
         <ul class="p-points">
           <li><strong>Demo level:</strong> shows how different creatures, moves and types interact.</li>
           <li><strong>Two playtest sessions:</strong> watching others play through it, then balancing both the level and the system based on their feedback.</li>

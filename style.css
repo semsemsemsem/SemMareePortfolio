@@ -237,6 +237,7 @@ img{max-width:100%}
 .p-figure a{display:block;border:1px solid var(--line-strong);background:var(--surface-2)}
 .p-figure>video{border:1px solid var(--line-strong)}
 .p-figure img,.p-figure video{width:100%;height:auto;display:block}
+.p-figure a+a{margin-top:10px}
 .p-figure figcaption{padding:10px 0 0;color:var(--muted);font-size:.98rem;line-height:1.55}
 .p-figure figcaption::before{counter-increment:fig;content:"Fig. " counter(fig) " — ";font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-3)}
 .p-figure figcaption strong{color:var(--text)}

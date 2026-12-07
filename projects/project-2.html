@@ -32,9 +32,12 @@
     <p class="p-intro">A playable prototype built in 4 weeks with a team of 4, to validate the concept we spent the previous weeks refining: a wholesome game about exploring an island, photographing its creatures and filling in a journal.</p>
   </header>
 
-  <!-- [EDIT] cover: replace the placeholder with <img src="../images/barbabello-cover.webp" alt="...">
-       or a YouTube embed: <div class="p-cover p-video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" ...></iframe></div> -->
-  <div class="p-cover p-placeholder">Gameplay video or cover image</div>
+  <!-- [EDIT] cover: the demo trailer (plays with sound when the visitor presses play) -->
+  <div class="p-cover p-video">
+    <video controls playsinline preload="metadata" poster="../images/barbabello-trailer.webp" aria-label="Notes on Barbabello Island demo trailer">
+      <source src="../images/barbabello-trailer.mp4" type="video/mp4">
+    </video>
+  </div>
 
   <!-- [EDIT] quick facts -->
   <div class="p-meta">
@@ -75,10 +78,16 @@
           <li><strong>Player character:</strong> the character, its controls and the camera, moving around a template level.</li>
           <li><strong>Shared early:</strong> posted to the team as a video in the first progress update, so everyone could see how the player moves.</li>
         </ul>
-        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
         <figure class="p-figure">
-          <div class="p-placeholder">Character moving around the template level</div>
-          <figcaption><strong>3Cs:</strong> caption goes here.</figcaption>
+          <video autoplay muted loop playsinline preload="metadata" poster="../images/barbabello-walk.webp" aria-label="Walking through the island in first person, with headbob">
+            <source src="../images/barbabello-walk.webm" type="video/webm">
+            <source src="../images/barbabello-walk.mp4" type="video/mp4">
+          </video>
+          <figcaption><strong>3Cs:</strong> first-person movement across the island, with headbob and footsteps to make walking feel grounded.</figcaption>
+        </figure>
+        <figure class="p-figure">
+          <a href="../images/barbabello-jump-blueprint.webp" target="_blank" rel="noopener" title="Open full size"><img src="../images/barbabello-jump-blueprint.webp" alt="Jump input blueprint: a switch on the player state, a branch that blocks jumping while crouching or focusing, plus headbob and a footstep timeline" loading="lazy"></a>
+          <figcaption><strong>Jump &amp; headbob:</strong> input runs through a switch on the player state (walking, photograph, journaling), so jumping only works while walking and not while crouching or focusing.</figcaption>
         </figure>
       </div>
 
@@ -90,10 +99,16 @@
           <li><strong>Made it our own:</strong> because the logic was understood, it could be changed without breaking the blueprints: an added zoom function and the team's naming convention.</li>
           <li><strong>Result:</strong> pictures can be taken and saved, and zoom gives players more control over each shot.</li>
         </ul>
-        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
         <figure class="p-figure">
-          <div class="p-placeholder">Taking a picture with the camera and zoom</div>
-          <figcaption><strong>Camera:</strong> caption goes here.</figcaption>
+          <video autoplay muted loop playsinline preload="metadata" poster="../images/barbabello-camera.webp" aria-label="Taking pictures of a deer with the camera, then browsing them in the photo gallery">
+            <source src="../images/barbabello-camera.webm" type="video/webm">
+            <source src="../images/barbabello-camera.mp4" type="video/mp4">
+          </video>
+          <figcaption><strong>Camera:</strong> taking pictures of a creature, then browsing them in the gallery.</figcaption>
+        </figure>
+        <figure class="p-figure">
+          <a href="../images/barbabello-zoom-blueprint.webp" target="_blank" rel="noopener" title="Open full size"><img src="../images/barbabello-zoom-blueprint.webp" alt="Camera zoom blueprint: zoom input only in the photograph state, clamped between a minimum and maximum, then smoothed with a timeline that lerps the field of view" loading="lazy"></a>
+          <figcaption><strong>Zoom:</strong> only active in photograph mode, clamped between a minimum and maximum, and smoothed with a timeline that blends the field of view.</figcaption>
         </figure>
       </div>
 
@@ -105,10 +120,17 @@
           <li><strong>Options compared:</strong> AI behaviour took too long to implement, and splines limited what the animals could do.</li>
           <li><strong>Chosen:</strong> level sequencers, a tool that was new to me. Learned the basics from a tutorial, then experimented with it in-engine to populate the demo island.</li>
         </ul>
-        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
         <figure class="p-figure">
-          <div class="p-placeholder">Level sequencer / creatures on the island</div>
-          <figcaption><strong>Creatures:</strong> caption goes here.</figcaption>
+          <video autoplay muted loop playsinline preload="metadata" poster="../images/barbabello-muskrat.webp" aria-label="A muskrat running and rolling along a path on the island, driven by a level sequence">
+            <source src="../images/barbabello-muskrat.webm" type="video/webm">
+            <source src="../images/barbabello-muskrat.mp4" type="video/mp4">
+          </video>
+          <figcaption><strong>Level sequence in action:</strong> a muskrat running along the path and hiding behind a rock, with no AI needed.</figcaption>
+        </figure>
+        <figure class="p-figure">
+          <a href="../images/barbabello-sequencer-muskrat.webp" target="_blank" rel="noopener" title="Open full size"><img src="../images/barbabello-sequencer-muskrat.webp" alt="Level sequencer track for the muskrat: run, roll and run animations with location keyframes" loading="lazy"></a>
+          <a href="../images/barbabello-sequencer-colobus.webp" target="_blank" rel="noopener" title="Open full size"><img src="../images/barbabello-sequencer-colobus.webp" alt="Level sequencer track for the colobus monkey: walk, eat and walk animations with transform keyframes" loading="lazy"></a>
+          <figcaption><strong>Sequencer tracks:</strong> each creature is a timeline of animations (run, roll, walk, eat) with keyframed movement.</figcaption>
         </figure>
       </div>
 
@@ -120,10 +142,9 @@
           <li><strong>What landed:</strong> the giant fish eating the bird, first seen through the forest and later at the beach, got a big laugh and showed the vibe we were going for.</li>
           <li><strong>What broke:</strong> as a rough prototype, the journal broke occasionally and some animations broke after a while. Players stayed enthusiastic about the concept anyway.</li>
         </ul>
-        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
         <figure class="p-figure">
-          <div class="p-placeholder">The build at playday</div>
-          <figcaption><strong>Playday:</strong> caption goes here.</figcaption>
+          <a href="../images/barbabello-fish.webp" target="_blank" rel="noopener" title="Open full size"><img src="../images/barbabello-fish.webp" alt="Camera view of the giant fish leaping out of the sea above the beach" loading="lazy"></a>
+          <figcaption><strong>The playday highlight:</strong> the giant fish, first spotted from the forest and later at the beach, where it eats the bird.</figcaption>
         </figure>
       </div>
     </section>
@@ -144,5 +165,11 @@
 
 </main>
 
+<script>
+  /* looping clips: show the still image instead for visitors who prefer reduced motion */
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('video[autoplay]').forEach(function(v){ v.removeAttribute('autoplay'); v.pause(); });
+  }
+</script>
 </body>
 </html>

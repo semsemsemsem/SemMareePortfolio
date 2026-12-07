@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- [EDIT] tab title -->
+<title>Notes on Barbabello – prototype — Sem Maree</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="../index.html" class="brand"><span class="mark"></span>Sem Maree</a>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a href="../index.html#work" class="back">← All work</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="p-hero">
+    <!-- [EDIT] discipline / engine -->
+    <span class="p-role">Tech / 3Cs design · Unreal Engine</span>
+    <!-- [EDIT] project name -->
+    <h1>Notes on Barbabello – prototype</h1>
+    <!-- [EDIT] one-paragraph pitch: what it is and why it's interesting -->
+    <p class="p-intro">A playable prototype built in 4 weeks with a team of 4, to validate the concept we spent the previous weeks refining: a wholesome game about exploring an island, photographing its creatures and filling in a journal.</p>
+  </header>
+
+  <!-- [EDIT] cover: replace the placeholder with <img src="../images/barbabello-cover.webp" alt="...">
+       or a YouTube embed: <div class="p-cover p-video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" ...></iframe></div> -->
+  <div class="p-cover p-placeholder">Gameplay video or cover image</div>
+
+  <!-- [EDIT] quick facts -->
+  <div class="p-meta">
+    <div><h4>My role</h4><p>Tech / 3Cs designer</p></div>
+    <div><h4>Team</h4><p>4 people</p></div>
+    <div><h4>Duration</h4><p>4 weeks</p></div>
+    <div><h4>Tools</h4><p>Unreal Engine 5</p></div>
+  </div>
+
+  <div class="p-body">
+
+    <section class="p-block">
+      <h2>Overview</h2>
+      <!-- [EDIT] -->
+      <p><strong>Goal:</strong> validate the concept the team created and refined in the first weeks of the project, with a prototype people could actually play.</p>
+      <p><strong>Prototype scope:</strong> a functional camera, a journal and 5 creatures spread across the island, playable at playday.</p>
+    </section>
+
+    <section class="p-block">
+      <h2>What I did</h2>
+      <!-- [EDIT] be specific about your own contribution, especially on team projects -->
+      <ul>
+        <li>Built the 3Cs: the player character, its controls and the camera</li>
+        <li>Built the camera mechanic for taking and saving pictures, including a zoom function</li>
+        <li>Populated the island with creatures using level sequencers</li>
+        <li>Helped with the foliage on the island</li>
+        <li>Submitted to Perforce frequently with clear descriptions, and posted weekly progress updates to the team</li>
+      </ul>
+    </section>
+
+    <section class="p-block p-wide">
+      <h2>Design process</h2>
+
+      <!-- 01 3Cs -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">01</span><h3>Character &amp; controls</h3></div>
+        <ul class="p-points">
+          <li><strong>Player character:</strong> the character, its controls and the camera, moving around a template level.</li>
+          <li><strong>Shared early:</strong> posted to the team as a video in the first progress update, so everyone could see how the player moves.</li>
+        </ul>
+        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
+        <figure class="p-figure">
+          <div class="p-placeholder">Character moving around the template level</div>
+          <figcaption><strong>3Cs:</strong> caption goes here.</figcaption>
+        </figure>
+      </div>
+
+      <!-- 02 CAMERA -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">02</span><h3>Camera</h3></div>
+        <ul class="p-points">
+          <li><strong>Learned the principle first:</strong> watched a photography tutorial in full before rebuilding it, to understand how it works instead of copying steps.</li>
+          <li><strong>Made it our own:</strong> because the logic was understood, it could be changed without breaking the blueprints: an added zoom function and the team's naming convention.</li>
+          <li><strong>Result:</strong> pictures can be taken and saved, and zoom gives players more control over each shot.</li>
+        </ul>
+        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
+        <figure class="p-figure">
+          <div class="p-placeholder">Taking a picture with the camera and zoom</div>
+          <figcaption><strong>Camera:</strong> caption goes here.</figcaption>
+        </figure>
+      </div>
+
+      <!-- 03 CREATURES -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">03</span><h3>Creatures</h3></div>
+        <ul class="p-points">
+          <li><strong>The problem:</strong> writing AI for every animal would take too long for a prototype.</li>
+          <li><strong>Options compared:</strong> AI behaviour took too long to implement, and splines limited what the animals could do.</li>
+          <li><strong>Chosen:</strong> level sequencers, a tool that was new to me. Learned the basics from a tutorial, then experimented with it in-engine to populate the demo island.</li>
+        </ul>
+        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
+        <figure class="p-figure">
+          <div class="p-placeholder">Level sequencer / creatures on the island</div>
+          <figcaption><strong>Creatures:</strong> caption goes here.</figcaption>
+        </figure>
+      </div>
+
+      <!-- 04 PLAYDAY -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">04</span><h3>Playday</h3></div>
+        <ul class="p-points">
+          <li><strong>Busy table:</strong> 2 laptops, both constantly in use, and the concept was well received.</li>
+          <li><strong>What landed:</strong> the giant fish eating the bird, first seen through the forest and later at the beach, got a big laugh and showed the vibe we were going for.</li>
+          <li><strong>What broke:</strong> as a rough prototype, the journal broke occasionally and some animations broke after a while. Players stayed enthusiastic about the concept anyway.</li>
+        </ul>
+        <!-- [EDIT] image or clip: replace the placeholder div with an <img> or <video> -->
+        <figure class="p-figure">
+          <div class="p-placeholder">The build at playday</div>
+          <figcaption><strong>Playday:</strong> caption goes here.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="p-block">
+    <h2>Challenges &amp; what I learned</h2>
+    <!-- [EDIT] -->
+    <p><strong>Scope:</strong> a prototype only has to prove the concept. Level sequencers instead of full AI got 5 creatures onto the island in time, and playday showed that was enough to sell the idea.</p>
+    <p><strong>Learning new tools:</strong> following a tutorial gives the basics, but experimenting in-engine is what makes it stick. Understanding the camera logic first is what made changes like the zoom possible without breaking anything.</p>
+  </section>
+
+  <div class="next">
+    <a href="../index.html#work"><small>Back to</small><strong>All work</strong></a>
+    <a href="project-1.html" class="next-project"><small>Next project</small><strong>A turn based combat tool</strong></a>
+  </div>
+
+</main>
+
+</body>
+</html>

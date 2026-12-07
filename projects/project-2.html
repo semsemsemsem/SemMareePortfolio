@@ -52,19 +52,18 @@
     <section class="p-block">
       <h2>Overview</h2>
       <!-- [EDIT] -->
-      <p><strong>Goal:</strong> validate the concept the team created and refined in the first weeks of the project, with a prototype people could actually play.</p>
-      <p><strong>Prototype scope:</strong> a functional camera, a journal and 5 creatures spread across the island, playable at playday.</p>
+      <p><strong>Goal:</strong> validate the game concept created in the previous weeks by creating a playable prototype.</p>
+      <p><strong>Prototype scope:</strong> a functional camera, a journal and 5 creatures spread across the island, playable at the end of the fourth week.</p>
     </section>
 
     <section class="p-block">
       <h2>What I did</h2>
       <!-- [EDIT] be specific about your own contribution, especially on team projects -->
       <ul>
-        <li>Built the 3Cs: the player character, its controls and the camera</li>
+        <li>Built the 3Cs, iterated the metrics and added feedback</li>
         <li>Built the camera mechanic for taking and saving pictures, including a zoom function</li>
         <li>Populated the island with creatures using level sequencers</li>
-        <li>Helped with the foliage on the island</li>
-        <li>Submitted to Perforce frequently with clear descriptions, and posted weekly progress updates to the team</li>
+        <li>Populated the island with foliage</li>
       </ul>
     </section>
 
@@ -73,10 +72,10 @@
 
       <!-- 01 3Cs -->
       <div class="p-step">
-        <div class="p-step-head"><span class="step-num">01</span><h3>Character &amp; controls</h3></div>
+        <div class="p-step-head"><span class="step-num">01</span><h3>Character and controls</h3></div>
         <ul class="p-points">
-          <li><strong>Player character:</strong> the character, its controls and the camera, moving around a template level.</li>
-          <li><strong>Shared early:</strong> posted to the team as a video in the first progress update, so everyone could see how the player moves.</li>
+          <li><strong>Player character:</strong> a basic implementation with walking, running, jumping and crouching.</li>
+          <li><strong>Feedback:</strong> added feedback systems such as the headbob and footsteps to make it feel like the player is walking around and not gliding.</li>
         </ul>
         <figure class="p-figure">
           <video autoplay muted loop playsinline preload="metadata" poster="../images/barbabello-walk.webp" aria-label="Walking through the island in first person, with headbob">
@@ -87,7 +86,7 @@
         </figure>
         <figure class="p-figure">
           <a href="../images/barbabello-jump-blueprint.webp" target="_blank" rel="noopener" title="Open full size"><img src="../images/barbabello-jump-blueprint.webp" alt="Jump input blueprint: a switch on the player state, a branch that blocks jumping while crouching or focusing, plus headbob and a footstep timeline" loading="lazy"></a>
-          <figcaption><strong>Jump &amp; headbob:</strong> input runs through a switch on the player state (walking, photograph, journaling), so jumping only works while walking and not while crouching or focusing.</figcaption>
+          <figcaption><strong>Jump and headbob:</strong> input runs through a switch on the player state (walking, photograph, journaling), so jumping only works while walking and not while crouching or focusing.</figcaption>
         </figure>
       </div>
 
@@ -138,9 +137,9 @@
       <div class="p-step">
         <div class="p-step-head"><span class="step-num">04</span><h3>Playday</h3></div>
         <ul class="p-points">
-          <li><strong>Busy table:</strong> 2 laptops, both constantly in use, and the concept was well received.</li>
           <li><strong>What landed:</strong> the giant fish eating the bird, first seen through the forest and later at the beach, got a big laugh and showed the vibe we were going for.</li>
           <li><strong>What broke:</strong> as a rough prototype, the journal broke occasionally and some animations broke after a while. Players stayed enthusiastic about the concept anyway.</li>
+          <li><strong>Takeaway:</strong> despite it being a rough prototype, players still enjoyed playing the game and the creatures managed to sell the vision for the game. It was enough to sell the concept.</li>
         </ul>
         <figure class="p-figure">
           <a href="../images/barbabello-fish.webp" target="_blank" rel="noopener" title="Open full size"><img src="../images/barbabello-fish.webp" alt="Camera view of the giant fish leaping out of the sea above the beach" loading="lazy"></a>

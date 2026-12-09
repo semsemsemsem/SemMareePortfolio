@@ -32,8 +32,8 @@
     <p class="p-intro">A drifting racing game built in 8 weeks by a team of 12, in a custom engine developed by fellow students. No Unreal, no ready-made tools: every pipeline had to be defined from scratch, and the engine was still being built while the game was made in it.</p>
   </header>
 
-  <!-- [EDIT] cover: trailer or gameplay video goes here -->
-  <div class="p-cover p-placeholder">Trailer / gameplay video</div>
+  <!-- [EDIT] cover image -->
+  <div class="p-cover"><img src="../images/drift-cover.webp" alt="Race start in Catch my drift!: a car on the starting line with Go! on screen, a lap counter and a minimap of the track"></div>
 
   <!-- [EDIT] quick facts -->
   <div class="p-meta">
@@ -51,6 +51,10 @@
       <p><strong>Goal:</strong> build a custom engine, then develop a racing game with it.</p>
       <p><strong>Team:</strong> 8 programmers, 2 designers and 2 visual artists. The programmers built the engine, the artists built the track tool in Houdini, and design built the game with both.</p>
       <p><strong>Result:</strong> an MVP released on <a href="https://buas.itch.io/catch-my-drift" target="_blank" rel="noopener">itch.io</a>, updated based on player feedback.</p>
+      <figure class="p-figure">
+        <a href="../images/drift-team.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-team.webp" alt="The Catch my drift! team of 12 standing outside the university building" loading="lazy"></a>
+        <figcaption><strong>The team:</strong> programmers, designers and visual artists working in one engine for the first time.</figcaption>
+      </figure>
     </section>
 
     <section class="p-block">
@@ -75,9 +79,10 @@
           <li><strong>Unfinished for 90% of development:</strong> the engine and the track tool were built at the same time as the game. Features were missing or broken for most of the block, so work had to be planned around what existed that week.</li>
           <li><strong>No prototyping:</strong> design couldn't build its own prototypes or fix things in code. Ideas had to be communicated clearly enough for someone else to build them.</li>
         </ul>
-        <figure class="p-figure">
-          <div class="p-placeholder">Screenshot of the engine or a pipeline overview</div>
-          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        <figure class="p-figure p-pair">
+          <a href="../images/drift-export-files.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-export-files.webp" alt="Exported track files: boosts_boxes.json, boosts_mesh.glb, track_collision.col, track_mesh.glb and track_splines.json" loading="lazy"></a>
+          <a href="../images/drift-perforce.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-perforce.webp" alt="Perforce submit: added tracks to the engine and added a bugged version of the editor for fixing" loading="lazy"></a>
+          <figcaption><strong>Track pipeline:</strong> every track leaves Houdini as a set of mesh, spline, collision and boost files with an agreed naming convention, then goes into the engine through Perforce, sometimes together with a broken editor build for the programmers to fix.</figcaption>
         </figure>
       </div>
 
@@ -89,10 +94,6 @@
           <li><strong>Breakdowns for every core feature:</strong> what each feature does and why, so other disciplines knew exactly what to build and miscommunication was caught early.</li>
           <li><strong>Example, the boost pad:</strong> breakdown written, first version built by a programmer, intent clarified where it was unclear, bugs reported while using it, then improved until it worked as intended.</li>
         </ul>
-        <figure class="p-figure">
-          <div class="p-placeholder">Feature breakdown (e.g. boost pads)</div>
-          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
-        </figure>
       </div>
 
       <!-- 03 TRACK DESIGN -->
@@ -105,12 +106,13 @@
           <li><strong>Boost pads:</strong> the only level ingredient, kept simple so the focus stays on drifting. Placed in a wide corner at the highest point, right before the downhill straight, for a moment of speed.</li>
         </ul>
         <figure class="p-figure">
-          <div class="p-placeholder">Track in Houdini / in engine</div>
-          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+          <a href="../images/drift-track-houdini.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-track-houdini.webp" alt="The track as a spline in the custom Houdini tool, with boost pad markers along the road" loading="lazy"></a>
+          <figcaption><strong>Houdini track tool:</strong> the track is drawn as a spline, and the tool generates the road, collision and boost pads from it.</figcaption>
         </figure>
-        <figure class="p-figure">
-          <div class="p-placeholder">Track iterations</div>
-          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        <figure class="p-figure p-pair">
+          <a href="../images/drift-track-engine.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-track-engine.webp" alt="The track loaded in the custom engine editor, seen from above over the landscape" loading="lazy"></a>
+          <a href="../images/drift-race.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-race.webp" alt="In-game screenshot: a car drifting along the track, with the lap counter and minimap" loading="lazy"></a>
+          <figcaption><strong>From tool to game:</strong> the same track in the engine editor, and in a race after the final iteration.</figcaption>
         </figure>
       </div>
 
@@ -122,9 +124,14 @@
           <li><strong>Through the proper channels:</strong> bugs couldn't be fixed from the design side, so each one went to the responsible programmer as a GitHub task, following the team's QA document.</li>
           <li><strong>Short loop with the tool:</strong> sitting next to the artist building the Houdini tool meant bugs were reported directly and usually fixed within the hour. Using the tool shaped what it became.</li>
         </ul>
-        <figure class="p-figure">
-          <div class="p-placeholder">Bug report / GitHub task</div>
-          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        <figure class="p-figure p-pair">
+          <a href="../images/drift-bug-template.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-bug-template.webp" alt="Bug reporting section of the QA document: the triage process and the template for GitHub bug reports" loading="lazy"></a>
+          <a href="../images/drift-bug-boost.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-bug-boost.webp" alt="GitHub bug report: no boost while inside the boost panel, with steps to reproduce, expected behaviour and notes" loading="lazy"></a>
+          <figcaption><strong>Bug reports:</strong> the template from the QA document, and a report on the boost pads: Houdini-generated trigger boxes were much bigger than the hand-made ones, which exposed a bug in the boost logic.</figcaption>
+        </figure>
+        <figure class="p-figure p-narrow">
+          <a href="../images/drift-tool-debug.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-tool-debug.webp" alt="Chat with the artist building the track tool: screenshots of a Houdini error and the node network to trace where it starts" loading="lazy"></a>
+          <figcaption><strong>Debugging the tool together:</strong> sharing errors and node networks straight with the artist building the Houdini tool, so issues got fixed within the hour.</figcaption>
         </figure>
       </div>
 
@@ -134,12 +141,22 @@
         <ul class="p-points">
           <li><strong>Playtest 1:</strong> first feel for the track: blind corners, road width and whether the direction was readable.</li>
           <li><strong>Playtest 2:</strong> tested whether corner sequences gave enough boost for the straights after them. They didn't, so the boost economy was recalibrated.</li>
-          <li><strong>Night of the Nerds:</strong> a public event in Eindhoven. A Google Form gathered data on the intended experiences of speed and mastery, and confirmed the boost changes worked.</li>
+          <li><strong>Night of the Nerds:</strong> a public event in Eindhoven. A Google Form gathered data on the intended experiences of speed and mastery, and confirmed the boost changes worked. A controller diagram helped onboard new players quickly.</li>
+          <li><strong>Split drift:</strong> internally, one drift button seemed the best option, but players liked drifting with a separate input for each direction. It became a toggle in the menu, a reminder that my own preference is only one data point.</li>
           <li><strong>Data over feel:</strong> instead of only asking questions and observing, each test was set up to measure whether the intended experience was actually reached.</li>
         </ul>
         <figure class="p-figure">
-          <div class="p-placeholder">Night of the Nerds / playtest results</div>
-          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+          <a href="../images/drift-nerds.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-nerds.webp" alt="Night of the Nerds: players racing on a steering wheel and controller, next to a Catch my drift! poster with QR codes for itch.io and the survey" loading="lazy"></a>
+          <figcaption><strong>Night of the Nerds:</strong> players on wheel and controller, with QR codes for the game and the survey on the table.</figcaption>
+        </figure>
+        <figure class="p-figure p-pair">
+          <a href="../images/drift-splitdrift-form.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-splitdrift-form.webp" alt="Survey answers praising the split drift controls" loading="lazy"></a>
+          <a href="../images/drift-splitdrift-menu.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-splitdrift-menu.webp" alt="Options menu with a Drift setting next to Volume" loading="lazy"></a>
+          <figcaption><strong>Feedback to feature:</strong> survey answers about the split drift, and the drift toggle it led to in the options menu.</figcaption>
+        </figure>
+        <figure class="p-figure p-narrow">
+          <a href="../images/drift-controls.webp" target="_blank" rel="noopener" title="Click to enlarge"><img src="../images/drift-controls.webp" alt="Controller diagram: left stick steering, LT brake, RT accelerate, X drift and A boost" loading="lazy"></a>
+          <figcaption><strong>Onboarding:</strong> the controller diagram made for Night of the Nerds.</figcaption>
         </figure>
       </div>
     </section>

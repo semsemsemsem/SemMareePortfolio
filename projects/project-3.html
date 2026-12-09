@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- [EDIT] tab title -->
+<title>Catch my drift! — Sem Maree</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="../index.html" class="brand"><span class="mark"></span>Sem Maree</a>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a href="../index.html#work" class="back">← All work</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="p-hero">
+    <!-- [EDIT] discipline / engine -->
+    <span class="p-role">Tech / level design · Custom engine</span>
+    <!-- [EDIT] project name -->
+    <h1>Catch my drift!</h1>
+    <!-- [EDIT] one-paragraph pitch -->
+    <p class="p-intro">A drifting racing game built in 8 weeks by a team of 12, in a custom engine developed by fellow students. No Unreal, no ready-made tools: every pipeline had to be defined from scratch, and the engine was still being built while the game was made in it.</p>
+  </header>
+
+  <!-- [EDIT] cover: trailer or gameplay video goes here -->
+  <div class="p-cover p-placeholder">Trailer / gameplay video</div>
+
+  <!-- [EDIT] quick facts -->
+  <div class="p-meta">
+    <div><h4>My role</h4><p>Tech / level designer</p></div>
+    <div><h4>Team</h4><p>12 people</p></div>
+    <div><h4>Duration</h4><p>8 weeks</p></div>
+    <div><h4>Tools</h4><p>Custom engine, Houdini</p></div>
+  </div>
+
+  <div class="p-body">
+
+    <section class="p-block">
+      <h2>Overview</h2>
+      <!-- [EDIT] -->
+      <p><strong>Goal:</strong> build a custom engine, then develop a racing game with it.</p>
+      <p><strong>Team:</strong> 8 programmers, 2 designers and 2 visual artists. The programmers built the engine, the artists built the track tool in Houdini, and design built the game with both.</p>
+      <p><strong>Result:</strong> an MVP released on <a href="https://buas.itch.io/catch-my-drift" target="_blank" rel="noopener">itch.io</a>, updated based on player feedback.</p>
+    </section>
+
+    <section class="p-block">
+      <h2>What I did</h2>
+      <!-- [EDIT] -->
+      <ul>
+        <li>Wrote feature breakdowns so programmers and artists could build what design needed</li>
+        <li>Designed the track as the only level designer, using a custom Houdini track tool</li>
+        <li>Tested the engine and tools during development and reported the bugs found</li>
+        <li>Ran 3 playtests, including Night of the Nerds, using a data-driven approach</li>
+      </ul>
+    </section>
+
+    <section class="p-block p-wide">
+      <h2>Design process</h2>
+
+      <!-- 01 CUSTOM ENGINE -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">01</span><h3>Working in a custom engine</h3></div>
+        <ul class="p-points">
+          <li><strong>Pipelines from scratch:</strong> nothing carried over from Unreal. How a feature goes from design to build, how a track gets into the engine, how work is reviewed: all of it had to be defined and agreed on with programmers and artists first.</li>
+          <li><strong>Unfinished for 90% of development:</strong> the engine and the track tool were built at the same time as the game. Features were missing or broken for most of the block, so work had to be planned around what existed that week.</li>
+          <li><strong>No prototyping:</strong> design couldn't build its own prototypes or fix things in code. Ideas had to be communicated clearly enough for someone else to build them.</li>
+        </ul>
+        <figure class="p-figure">
+          <div class="p-placeholder">Screenshot of the engine or a pipeline overview</div>
+          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        </figure>
+      </div>
+
+      <!-- 02 FEATURE BREAKDOWNS -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">02</span><h3>Feature breakdowns</h3></div>
+        <ul class="p-points">
+          <li><strong>Defining the game:</strong> joined an existing programming team, so the design still had to be written down. Started with a one-pager covering the USP, player experiences, pillars and core features.</li>
+          <li><strong>Breakdowns for every core feature:</strong> what each feature does and why, so other disciplines knew exactly what to build and miscommunication was caught early.</li>
+          <li><strong>Example, the boost pad:</strong> breakdown written, first version built by a programmer, intent clarified where it was unclear, bugs reported while using it, then improved until it worked as intended.</li>
+        </ul>
+        <figure class="p-figure">
+          <div class="p-placeholder">Feature breakdown (e.g. boost pads)</div>
+          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        </figure>
+      </div>
+
+      <!-- 03 TRACK DESIGN -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">03</span><h3>Track design</h3></div>
+        <ul class="p-points">
+          <li><strong>Research first:</strong> no prior experience with track design, so the terminology and good practices came first, including an analysis of a rational approach to track design. Sketches and paint-overs built up experience while the tool wasn't ready yet.</li>
+          <li><strong>Metrics:</strong> once the Houdini tool was available, used it to set up vehicle metrics: corner radius, S-bend length and how long a straight needs to be to boost after a corner sequence.</li>
+          <li><strong>Iteration:</strong> 8 iterations from first pass to final track, each one checked in-engine before submitting it to the build.</li>
+          <li><strong>Boost pads:</strong> the only level ingredient, kept simple so the focus stays on drifting. Placed in a wide corner at the highest point, right before the downhill straight, for a moment of speed.</li>
+        </ul>
+        <figure class="p-figure">
+          <div class="p-placeholder">Track in Houdini / in engine</div>
+          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        </figure>
+        <figure class="p-figure">
+          <div class="p-placeholder">Track iterations</div>
+          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        </figure>
+      </div>
+
+      <!-- 04 BUG REPORTING -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">04</span><h3>Testing and bug reporting</h3></div>
+        <ul class="p-points">
+          <li><strong>Part of the cycle:</strong> using the engine and tools every day meant running into bugs every day. Reporting them was part of development, not something done at the end.</li>
+          <li><strong>Through the proper channels:</strong> bugs couldn't be fixed from the design side, so each one went to the responsible programmer as a GitHub task, following the team's QA document.</li>
+          <li><strong>Short loop with the tool:</strong> sitting next to the artist building the Houdini tool meant bugs were reported directly and usually fixed within the hour. Using the tool shaped what it became.</li>
+        </ul>
+        <figure class="p-figure">
+          <div class="p-placeholder">Bug report / GitHub task</div>
+          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        </figure>
+      </div>
+
+      <!-- 05 PLAYTESTS -->
+      <div class="p-step">
+        <div class="p-step-head"><span class="step-num">05</span><h3>Playtests</h3></div>
+        <ul class="p-points">
+          <li><strong>Playtest 1:</strong> first feel for the track: blind corners, road width and whether the direction was readable.</li>
+          <li><strong>Playtest 2:</strong> tested whether corner sequences gave enough boost for the straights after them. They didn't, so the boost economy was recalibrated.</li>
+          <li><strong>Night of the Nerds:</strong> a public event in Eindhoven. A Google Form gathered data on the intended experiences of speed and mastery, and confirmed the boost changes worked.</li>
+          <li><strong>Data over feel:</strong> instead of only asking questions and observing, each test was set up to measure whether the intended experience was actually reached.</li>
+        </ul>
+        <figure class="p-figure">
+          <div class="p-placeholder">Night of the Nerds / playtest results</div>
+          <figcaption><strong>[Caption]:</strong> describe the image here.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="p-block">
+    <h2>Challenges &amp; what I learned</h2>
+    <!-- [EDIT] -->
+    <p><strong>Depending on others:</strong> letting go of Unreal meant relying on programmers and artists for everything that ended up in the game. Understanding their pipelines early made estimates and requests a lot more realistic.</p>
+    <p><strong>Structure over feel:</strong> with no way to prototype, a structured approach replaced jumping into the engine: research, metrics, then data-driven playtests. That approach is worth keeping, even on familiar topics.</p>
+    <p><strong>QA as a process:</strong> reporting bugs properly instead of working around them got them fixed faster and kept the build stable.</p>
+  </section>
+
+  <div class="next">
+    <a href="../index.html#work"><small>Back to</small><strong>All work</strong></a>
+    <a href="project-2.html" class="next-project"><small>Next project</small><strong>Notes on Barbabello – prototype</strong></a>
+  </div>
+
+</main>
+
+<script>
+  /* looping clips: show the still image instead for visitors who prefer reduced motion */
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('video[autoplay]').forEach(function(v){ v.removeAttribute('autoplay'); v.pause(); });
+  }
+</script>
+<script src="../lightbox.js" defer></script>
+</body>
+</html>
